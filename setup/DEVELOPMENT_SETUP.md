@@ -130,7 +130,7 @@ Now let's get your actual C++ workspace ready!
 This course uses **Pull Requests** for assignment submissions - the same workflow used by professional development teams!
 
 #### **Step 1: Fork the Course Repository**
-1. Go to the course repository on GitHub: `https://github.com/INSTRUCTOR_USERNAME/cpp`
+1. Go to the course repository on GitHub: `https://github.com/DEmcla/csci330_f25`
 2. Click the "Fork" button to create your personal copy
 3. This creates `https://github.com/YOUR_USERNAME/cpp`
 
@@ -147,7 +147,7 @@ cd cpp
 #### **Step 3: Add Upstream Connection**
 ```bash
 # This connects you to the main course repository for updates
-git remote add upstream https://github.com/INSTRUCTOR_USERNAME/cpp.git
+git remote add upstream https://github.com/DEmcla/csci330_f25.git
 
 # Verify your connections
 git remote -v

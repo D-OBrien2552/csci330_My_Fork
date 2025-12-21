@@ -4,6 +4,10 @@ Build/
 cmake-build-*/
 out/
 
+# Binaries in devcontainer (test artifacts)
+.devcontainer/test
+.devcontainer/*.out
+
 # Compiled files
 *.exe
 *.out
@@ -83,5 +87,6 @@ compile_commands.json
 
 # Instructor-only content (SECURITY: Keep solutions private)
 instructor/
+docs/internal/
 *_solution.cpp
 *_solutions/

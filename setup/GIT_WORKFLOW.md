@@ -32,15 +32,15 @@ cd cpp
 
 ```bash
 # This allows you to pull updates from the main course repository
-git remote add upstream https://github.com/INSTRUCTOR_USERNAME/cpp.git
+git remote add upstream https://github.com/DEmcla/csci330_f25.git
 
 # Verify your remotes
 git remote -v
 # Should show:
 # origin    https://github.com/YOUR_USERNAME/cpp.git (fetch)
 # origin    https://github.com/YOUR_USERNAME/cpp.git (push)
-# upstream  https://github.com/INSTRUCTOR_USERNAME/cpp.git (fetch)
-# upstream  https://github.com/INSTRUCTOR_USERNAME/cpp.git (push)
+# upstream  https://github.com/DEmcla/csci330_f25.git (fetch)
+# upstream  https://github.com/DEmcla/csci330_f25.git (push)
 ```
 
 ### 4. Configure Git Identity
@@ -54,7 +54,7 @@ git config user.email "your.email@university.edu"
 
 ```bash
 # Replace FirstName and LastName with your actual name
-mkdir -p csci330_f25/assignments/CSCI330_FirstName_LastName
+mkdir -p assignments/CSCI330_FirstName_LastName
 ```
 
 ## Weekly Assignment Workflow
@@ -92,10 +92,10 @@ git branch
 
 ```bash
 # Copy assignment template to your directory
-cp -r csci330_f25/assignment-templates/HW_01/* csci330_f25/assignments/CSCI330_FirstName_LastName/week01/
+cp -r assignment-templates/chapter-01/* assignments/CSCI330_FirstName_LastName/chapter-01/
 
 # Navigate to your assignment directory
-cd csci330_f25/assignments/CSCI330_FirstName_LastName/week01/
+cd assignments/CSCI330_FirstName_LastName/chapter-01/
 ```
 
 ### Step 4: Complete Your Work

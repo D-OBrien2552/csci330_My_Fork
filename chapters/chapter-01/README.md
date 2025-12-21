@@ -16,8 +16,9 @@
 3. **🔧 [Quick Help](quick-help.md)** - Troubleshooting and common solutions
 
 ### **Reference Materials**
-- **📖 Textbook Chapter 1**: "Up and Running" 
+- **📖 Textbook Chapter 1**: "Up and Running"
 - **🛠️ [Setup Guide](../../setup/DEVELOPMENT_SETUP.md)**: If you need environment help
+- **📂 [Git Workflow](../../setup/GIT_WORKFLOW.md)**: How to submit assignments via Pull Requests
 - **📋 [Assignment Templates](../../assignment-templates/)**: Starting code structures
 
 ---
@@ -39,7 +40,7 @@ Before moving to Chapter 2, ensure you can:
 - [ ] **Environment Setup**: Docker + VS Code working correctly
 - [ ] **First Program**: Compile and run "Hello World" successfully  
 - [ ] **Build System**: Use CMake to build projects
-- [ ] **Git Workflow**: Create feature branch and submit Pull Request
+- [ ] **Git Workflow**: Create feature branch and submit Pull Request ([guide](../../setup/GIT_WORKFLOW.md))
 - [ ] **Debugging**: Step through code using VS Code debugger
 - [ ] **Understanding**: Explain basic C++ program structure
 
